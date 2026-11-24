@@ -205,7 +205,7 @@ alias mci='mvn clean install'
 alias mkp='openssl rand -base64 48'
 alias root='sudo su -'
 alias tax='tmux detach >/dev/null 2>&1; tmux attach || tmux'
-alias tf='tofu'
+alias tf='terragrunt'
 alias amke='make'
 alias bugs='rg -i "(fixme|todo)"'
 alias rgi='rg --no-ignore'
@@ -272,7 +272,7 @@ findsrc() {
 bindkey -s '^f' "findsrc\n"
 
 # Start turbocharged calculator
-i() { ipython3 || ipython || python3 || python }
+i() { python3 -i ~/dotfiles/calculator/calc.py }
 
 # Return absolute path to files
 gp() { [[ $1 = /* ]] && echo "$1" || echo "$PWD/${1#./}" }
