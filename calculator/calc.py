@@ -16,4 +16,7 @@ def c_to_k(celsius):
 def k_to_c(kelvin):
     return kelvin-273.15
 
+def psi_to_bar(psi):
+    return psi*0.0689476
+
 print("TURBOCALC 1.0")
