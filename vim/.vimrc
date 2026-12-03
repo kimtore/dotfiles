@@ -11,6 +11,8 @@ Plugin 'VundleVim/Vundle.vim'
 
 " Global plugins
 Plugin 'preservim/nerdtree'
+Plugin 'junegunn/fzf'
+Plugin 'junegunn/fzf.vim'
 
 " locally installed plugins
 if filereadable($HOME."/.vim/plugins.vim")
@@ -140,6 +142,9 @@ autocmd BufNewFile,BufRead *.go setlocal noexpandtab tabstop=4 shiftwidth=4
 " --- NERD tree
 map <C-D> :NERDTreeToggle<CR>
 let NERDTreeQuitOnOpen = 1
+
+" --- fzf
+map <C-F> :FZF!<CR>
 
 " don't use Ex mode
 map Q <Nop>
